@@ -36,7 +36,7 @@ Key features of the implementation:
 │   ├── main_2D.m                               # 2D far-field, vertex-, and edge-sharing experiments
 │   ├── main_3D.m                               # 3D far-field, vertex-, edge-, and face-sharing experiments
 │   └── main_GMM_2D.m                           # 2D Gaussian Mixture Model clustering experiments 
-├── 📂 output/                                  # Auto-created directory for saved plots and rank samples
+├── 📂 output/                                  # Auto-created directory for saved plots and rank samples (git-ignored)
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -116,7 +116,7 @@ You can customize the experiment parameters directly at the top of each script i
   - `0` — Vertex-sharing (`far_distance = 1`)
   - `1` — Edge-sharing in 2D and 3D (`far_distance = 1`)
   - `2` — Face-sharing in 3D (`far_distance = 1`)
-- `n_Point`: Number of particles per coordinate direction ($n = \texttt{n\_Point}^{\texttt{Dim}}$).
+- `n_Point`: Number of particles per coordinate direction ($n =$ n_Point $^{\text{Dim}}$).
 - `total_Num_of_Exp`: Number of Monte Carlo realizations (`2000` for $n \le 8{,}100$; `500` for $n > 8{,}100$).
 - `tol`: Spectral rank truncation threshold (`1e-12`).
 
