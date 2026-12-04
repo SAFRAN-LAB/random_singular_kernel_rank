@@ -5,6 +5,16 @@ clc;
 src_dir = fullfile('..', 'src');
 addpath(src_dir);
 
+src_dir = fullfile('..', 'src');
+addpath(src_dir);
+    
+% Define ../output folder and create it automatically if it doesn't exist
+output_dir = fullfile('..', 'output');
+if ~exist(output_dir, 'dir')
+    mkdir(output_dir);
+end
+
+
 set(0, 'DefaultFigureVisible', 'on');    % Turn it 'off' if You don't want to see the histograms
 
 kernel_choice = 'kernel_1';
